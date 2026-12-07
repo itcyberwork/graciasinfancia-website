@@ -1,0 +1,37 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "irlandaperez.com"
+        }
+      ],
+      "destination": "https://graciasinfancia.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.irlandaperez.com"
+        }
+      ],
+      "destination": "https://graciasinfancia.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.graciasinfancia.com"
+        }
+      ],
+      "destination": "https://graciasinfancia.com/:path*",
+      "permanent": true
+    }
+  ]
+}
