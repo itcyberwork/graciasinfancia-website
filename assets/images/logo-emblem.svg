@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" role="img" aria-label="Gracias infancia emblem">
+  <circle cx="40" cy="40" r="37" fill="#FFFFFF" stroke="#E4DFEC" stroke-width="2"/>
+  <path d="M18 52C18 35.4315 27.8497 22 40 22C52.1503 22 62 35.4315 62 52" stroke="#B5336A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M25.5 52C25.5 40.1 32 30.5 40 30.5C48 30.5 54.5 40.1 54.5 52" stroke="#C79248" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M33 52C33 44.8 36.1 39 40 39C43.9 39 47 44.8 47 52" stroke="#131D3B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="16" y1="55" x2="64" y2="55" stroke="#131D3B" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

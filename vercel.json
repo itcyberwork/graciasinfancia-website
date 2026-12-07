@@ -8,7 +8,7 @@
           "value": "irlandaperez.com"
         }
       ],
-      "destination": "https://graciasinfancia.com/:path*",
+      "destination": "https://www.graciasinfancia.com/:path*",
       "permanent": true
     },
     {
@@ -19,18 +19,7 @@
           "value": "www.irlandaperez.com"
         }
       ],
-      "destination": "https://graciasinfancia.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.graciasinfancia.com"
-        }
-      ],
-      "destination": "https://graciasinfancia.com/:path*",
+      "destination": "https://www.graciasinfancia.com/:path*",
       "permanent": true
     }
   ]
